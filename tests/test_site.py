@@ -5,7 +5,7 @@ import re
 import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DOMAIN = "artermis-project.net"
+DOMAIN = "artemis-project.net"
 OWUI_URL = f"https://ki.{DOMAIN}"
 
 FORBIDDEN_TERMS = [
